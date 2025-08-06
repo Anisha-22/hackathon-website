@@ -1,0 +1,111 @@
+body{
+    background-image: url(han.jpg);
+    background-size: cover;
+}
+#consult{
+    text-align: center;
+    font-size: 50px;
+    text-decoration:underline;
+    animation: consult1 2s linear 3s infinite alternate;
+}
+
+@keyframes consult1{from{font-size: 50px;}
+to{font-size: 55px;}}
+
+#na{font-size: 30px;
+    text-decoration: underline;
+    margin-left: 100px; 
+font-weight: bold;}
+
+
+#name:hover{transform: scale(1.1);
+    background-color:rgb(166, 236, 238) ;
+}
+#age:hover{transform: scale(1.1);
+    background-color:rgb(166, 236, 238) ;}
+
+#name{height: 20px;
+        background-color: cadetblue;
+        box-shadow: 4px 4px 10px rgba(12, 12, 12, 0.877);
+    }
+
+
+
+#ag{font-size: 30px;
+    text-decoration: underline;
+    margin-left: 110px;
+    font-weight: bold;
+}
+
+#ag:hover .label {
+    color:  rgb(73, 73, 252);
+}
+
+#na:hover .label {
+    color: rgb(73, 73, 252);
+}
+
+
+#age{
+height: 20px;
+        background-color: cadetblue;
+        box-shadow: 4px 4px 10px rgba(12, 12, 12, 0.877);
+
+    }
+
+
+#blood{
+    margin-left:110px ;
+    font-size: 20px;
+}
+
+#heading1{
+    font-size: 30px;
+    text-decoration: underline;
+}
+#heading1:hover{
+    color: rgb(73, 73, 252);
+}
+#allergy{
+    margin-left: 110px;
+    font-size:20px ;
+}
+
+#heading2{
+    font-size: 30px;
+    text-decoration: underline;
+}
+#heading2:hover{ color: rgb(73, 73, 252);}
+#heading3{
+    font-size: 30px;
+    text-decoration: underline;
+    
+}
+#heading3:hover{
+    color: rgb(73, 73, 252);
+}
+#time{
+    margin-left: 110px;
+    font-size:20px ;
+}
+#consent{
+    margin-left: 110px;
+    font-size:20px ;
+    
+}
+
+
+.what{
+    cursor: pointer;
+}
+#submit{
+    height: 40px;
+    background-color: rgb(120, 147, 223);
+    margin-left: 100px;
+}
+#off{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+  font-weight: bold;
+}

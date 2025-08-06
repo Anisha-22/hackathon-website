@@ -1,0 +1,293 @@
+
+
+body{
+    background-image: url(blue2.jpg);
+    background-size: contain
+}
+
+
+
+@keyframes slideIn {
+    0% {
+        transform: translateX(-100%);
+       
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+       
+        opacity: 1;
+       
+    }
+}
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+#description{
+    border: 2px solid black;
+    border-radius: 10%;
+    height: 500px;
+    width: 500px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    background-color: #9ac9fa;
+    box-shadow: 4px 4px 4px black;
+}
+
+#description:hover {
+    background-color: #92bfd1;
+    
+    color: #000000;
+    
+    
+    transform: scale(1.03);
+
+   
+  
+    cursor: pointer;
+ 
+}
+
+.intro {
+    display: flex;
+    width: 80vw;
+
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+   
+    gap: 30px;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+}
+
+.major {
+    display: flex;
+    flex-direction: row;
+}
+
+.registration {
+    background-color: #1e88e5;
+    border: 2px solid #1e88e5;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-left: 1000px;
+}
+
+.registration a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.registration:hover {
+    background-color: #fdd835;
+    border: 2px solid #fdd835;
+    color: #1e88e5;
+    transform: scale(1.05);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+#navbar {
+    background-color: #89b9f8;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+#navbar .mediconnect {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#navbar .main {
+    display: flex;
+    gap: 20px;
+}
+
+
+#navbar .main div a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    background-color: #123152;
+    opacity: 1;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+#navbar .main div a:hover {
+    background-color: #0056b3;
+    border-radius: 10px;
+}
+
+
+.major {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    align-items: center;
+}
+
+#picture {
+    width: 500px;
+    height: 200px;
+    transform: translateY(-210px);
+    box-shadow: 4px 4px 4px black;
+}
+
+#picture .image {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 4px 4px 4px 4px black;
+}
+
+.intro {
+    width: 50%;
+    text-align: center;
+}
+
+#name h2 {
+    font-size: 36px;
+    color: #007BFF;
+    margin-bottom: 20px;
+}
+
+#description {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+.registration {
+    display: block;
+    margin: 30px auto;
+    background-color: #28a745;
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    transform: translateY(-10px);
+}
+
+.registration:hover {
+    background-color: #218838;
+}
+
+
+@media (max-width: 768px) {
+    .major {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #picture {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    #name h2 {
+        font-size: 28px;
+    }
+
+    #description {
+        font-size: 16px;
+    }
+
+    .registration {
+        width: 80%;
+    }
+}
+
+.registration {
+    transition: transform 0.3s ease;
+}
+
+.registration:hover {
+    transform: scale(1.05);
+    animation: bounce 0.4s ease;
+}
+
+/* .image {
+    transition: transform 0.5s ease;
+}
+
+.image:hover {
+    transform: scale(1.05);
+} */
+
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: scale(1.05);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in-out forwards;
+}
+#medi{
+    color: yellow;
+}

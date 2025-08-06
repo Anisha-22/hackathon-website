@@ -1,0 +1,138 @@
+ body {
+      
+      background-color: #52685d;
+      margin: 0;
+      padding: 20px;
+    }
+
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #ceffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 4px 4px 10px rgb(5, 5, 5);
+    }
+
+    p{
+      text-align: center;
+      color: #080808;
+      text-decoration: underline;
+      font-weight: bold;
+      font-size: 50px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      color: #030303;
+      box-shadow: 4px 4px 10px rgb(35, 51, 51);
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #242424;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #020202;
+    }
+    #firstName:focus, #lastName:focus, #phone:focus, #email:focus, #emergencyContact:focus, #emergencyPhone:focus 
+    #address:focus,  #emergencyPhone:focus, #insurance:focus{
+  transform: scale(1.05);
+  transition: transform 0.2s ease;
+}
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+      }
+
+      input, select, textarea {
+        font-size: 16px;
+      }
+
+      button {
+        font-size: 16px;
+      }
+    }
+
+  
+    @media (max-width: 480px) {
+      body {
+        padding: 10px;
+      }
+
+      .container {
+        padding: 15px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      label {
+        font-size: 14px;
+      }
+
+      input, select, textarea {
+        font-size: 14px;
+      }
+
+       button {
+        font-size: 14px;
+        padding: 10px;
+      } 
+    }
+
+    #consultss{
+      height: 30px;
+   width: 100px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  left: 50%;
+  background-color: rgb(165, 199, 230);
+  box-shadow:0px 2px 0px 2px  rgb(35, 51, 51) ;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  color: #020202;
+  border: 2px solid rgb(35, 51, 51);
+  border-radius: 10px;
+  line-height: 30px;
+    }
+
+
+    #consultss:hover{background-color:rgb(111, 171, 227) ;}
+#what{
+  height:30px;
+  width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
